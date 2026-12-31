@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Əziz Atam, Yeni İlin Mübarək! — 2027</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    },
+                    colors: {
+                        midnight: '#0A111F',
+                        navycard: '#111C30',
+                        cream: '#F8F6F0',
+                        amber: {
+                            200: '#F7E3BA',
+                            300: '#EBCB8B',
+                            400: '#DCA854',
+                            500: '#C48B32',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #0A111F;
+            color: #F8F6F0;
+            overflow-x: hidden;
+        }
+
+        /* İsti qızılı-kəhrəba mətn parıltısı */
+        .amber-text {
+            background: linear-gradient(135deg, #FFF7E6 0%, #EBCB8B 45%, #C48B32 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Zərif kəhrəba işıq effekti */
+        .amber-glow {
+            box-shadow: 0 20px 60px -15px rgba(196, 139, 50, 0.16);
+        }
+
+        /* İncə qar dənəcikləri */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: rgba(248, 246, 240, 0.42);
+            user-select: none;
+            pointer-events: none;
+            z-index: 40;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10vh) translateX(0px);
+            }
+            50% {
+                transform: translateY(50vh) translateX(15px);
+            }
+            100% {
+                transform: translateY(110vh) translateX(-10px);
+            }
+        }
+
+        /* Yumşaq açılış animasiyası */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-amber-400 selection:text-midnight">
+
+    <!-- Yuxarı Qəhrəman (Hero) Bölməsi -->
+    <header class="relative w-full min-h-[82vh] sm:min-h-[88vh] flex items-center justify-center overflow-hidden">
+        <!-- Qış axşamı və bayram işıqları fon şəkli -->
+        <img 
+            src="https://images.unsplash.com/photo-1482517967863-00e15c9b44be?auto=format&fit=crop&w=1920&q=85" 
+            alt="Yeni İl İşıqları və Qış Axşamı" 
+            class="absolute inset-0 w-full h-full object-cover object-center scale-105 opacity-45"
+            onerror="this.src='https://placehold.co/1920x1080/0A111F/EBCB8B?text=Eziz+Atam+Yeni+Ilin+Mubarek'"
+        >
+        <!-- Tünd gecə-göy keçid (Gradient) -->
+        <div class="absolute inset-0 bg-gradient-to-b from-midnight/65 via-midnight/60 to-midnight"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(196,139,50,0.12)_0%,transparent_70%)]"></div>
+
+        <!-- Mərkəzi Başlıq -->
+        <div class="relative z-10 text-center px-6 max-w-3xl mx-auto py-12">
+            <span class="inline-block text-amber-300 text-xs sm:text-sm uppercase tracking-[0.3em] mb-5 font-normal">
+                Yeni İl • 2027
+            </span>
+            <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-semibold tracking-tight leading-[1.08] mb-6">
+                Əziz Atam,<br>
+                <span class="amber-text italic font-bold">Yeni İlin Mübarək!</span>
+            </h1>
+            
+            <!-- Zərif dekorativ xətt -->
+            <div class="flex items-center justify-center gap-3 my-7">
+                <span class="w-12 h-[1px] bg-amber-400/40"></span>
+                <span class="text-amber-400 text-sm">✦</span>
+                <span class="w-12 h-[1px] bg-amber-400/40"></span>
+            </div>
+
+            <p class="text-cream/90 text-base sm:text-xl font-light leading-relaxed max-w-xl mx-auto">
+                Ailəmizin sarsılmaz dayağı, yolumuza işıq salan müdrikliyim və ən böyük güvən yerim — yeni il sənə möhkəm cansağlığı və hüzur gətirsin.
+            </p>
+        </div>
+    </header>
+
+    <!-- Əsas Məzmun -->
+    <main class="max-w-4xl mx-auto px-5 sm:px-8 pb-20 flex flex-col gap-20">
+
+        <!-- Ata Üçün Səmimi Məktub Kartı -->
+        <section class="fade-up relative bg-navycard/85 backdrop-blur-sm border border-amber-400/20 rounded-3xl p-7 sm:p-12 md:p-14 amber-glow">
+            <div class="text-center mb-8">
+                <p class="font-serif italic text-amber-300 text-2xl sm:text-3xl">
+                    Dəyərli Atam...
+                </p>
+            </div>
+
+            <div class="space-y-6 text-cream/90 text-base sm:text-lg leading-[1.9] font-light text-center max-w-2xl mx-auto">
+                <p>
+                    Yeni bir ilin başlanğıcında sənə olan sonsuz hörmətimi və minnətdarlığımı dilə gətirmək istəyirəm. Sənin zəhmətin, fədakarlığın, hər çətin anda arxamızda dağ kimi dayanmağın və bizə verdiyin dəyərli öyüdlər həyatımın ən böyük gücüdür.
+                </p>
+                <p>
+                    Qoy <span class="text-amber-300 font-normal">2027-ci il</span> sənə hər şeydən əvvəl möhkəm cansağlığı, könül rahatlığı və hər addımında yeni uğurlar gətirsin. Üzündən təbəssüm, evimizdən isə sənin varlığının verdiyi güvən və hüzur heç vaxt əskik olmasın.
+                </p>
+                <p>
+                    Nə yaxşı ki, varsan, nə yaxşı ki, mənim atamsan. Yeni ilin mübarək olsun, əziz Atam!
+                </p>
+            </div>
+
+            <!-- Hörmət və Sevgi İmzası -->
+            <div class="mt-10 pt-8 border-t border-amber-400/15 text-center">
+                <p class="font-serif italic text-2xl sm:text-3xl amber-text font-semibold">
+                    Dərin hörmət və sevgi ilə — Övladın
+                </p>
+            </div>
+        </section>
+
+        <!-- Zərif Bayram Şəkilləri və Arzular (3 Kart) -->
+        <section class="fade-up grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-7">
+            <!-- Kart 1: Möhkəm Cansağlığı -->
+            <article class="group overflow-hidden rounded-3xl bg-navycard/70 border border-amber-400/15 transition duration-500 hover:border-amber-400/40">
+                <div class="aspect-[4/5] sm:aspect-[3/4] overflow-hidden relative">
+                    <img 
+                        src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=800&q=85" 
+                        alt="Qış Axşamı və İsti Yolka İşıqları" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        onerror="this.src='https://placehold.co/800x1000/111C30/EBCB8B?text=Mohkem+Cansagligi'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-midnight via-midnight/25 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6 text-center">
+                        <h2 class="font-serif text-2xl text-amber-200 mb-1.5">Möhkəm Cansağlığı</h2>
+                        <p class="text-sm text-cream/80 font-light leading-relaxed">
+                            Yeni ildə ən böyük arzumuz sənin daim sağlam, gümrah və enerjili olmağındır.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Kart 2: Hüzur və Güvən -->
+            <article class="group overflow-hidden rounded-3xl bg-navycard/70 border border-amber-400/15 transition duration-500 hover:border-amber-400/40">
+                <div class="aspect-[4/5] sm:aspect-[3/4] overflow-hidden relative">
+                    <img 
+                        src="https://images.unsplash.com/photo-1511268559489-34b624fbfcf5?auto=format&fit=crop&w=800&q=85" 
+                        alt="Sakit Qış Gecəsi və Bayram İşıqları" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        onerror="this.src='https://placehold.co/800x1000/111C30/EBCB8B?text=Huzur+ve+Bereket'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-midnight via-midnight/25 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6 text-center">
+                        <h2 class="font-serif text-2xl text-amber-200 mb-1.5">Hüzur və Bərəkət</h2>
+                        <p class="text-sm text-cream/80 font-light leading-relaxed">
+                            Sənin qurduğun ocaqda hər zaman rahatlıq, sevinc və firavanlıq hökm sürsün.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Kart 3: Yeni Uğurlar -->
+            <article class="group overflow-hidden rounded-3xl bg-navycard/70 border border-amber-400/15 transition duration-500 hover:border-amber-400/40">
+                <div class="aspect-[4/5] sm:aspect-[3/4] overflow-hidden relative">
+                    <img 
+                        src="https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=800&q=85" 
+                        alt="Yeni İl Atəşfəşanlığı 2027" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        onerror="this.src='https://placehold.co/800x1000/111C30/EBCB8B?text=Yeni+Ugurlar+2027'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-midnight via-midnight/25 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6 text-center">
+                        <h2 class="font-serif text-2xl text-amber-200 mb-1.5">Uğurlu Günlər</h2>
+                        <p class="text-sm text-cream/80 font-light leading-relaxed">
+                            2027-ci il bütün işlərində xeyir-bərəkət və qürurverici anlar bəxş etsin.
+                        </p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Zərif Alt Bilgi (Footer) -->
+    <footer class="border-t border-amber-400/15 py-10 text-center px-5">
+        <p class="font-serif text-amber-300 text-xl mb-1.5">Yeni İlin Mübarək, Əziz Atam — 2027</p>
+        <p class="text-cream/50 text-xs tracking-widest uppercase">Dərin hörmət və minnətdarlıqla</p>
+    </footer>
+
+    <!-- Yüngül qar dənəcikləri və yumşaq açılış skripti -->
+    <script>
+        // İncə qar dənəcikləri yaratmaq
+        function createSnowflakes() {
+            const count = window.innerWidth < 640 ? 18 : 30;
+            for (let i = 0; i < count; i++) {
+                const flake = document.createElement('div');
+                flake.className = 'snowflake';
+                flake.textContent = '❄';
+                flake.style.left = Math.random() * 100 + 'vw';
+                flake.style.fontSize = (Math.random() * 10 + 8) + 'px';
+                flake.style.opacity = (Math.random() * 0.4 + 0.15).toString();
+                flake.style.animationDuration = (Math.random() * 8 + 8) + 's';
+                flake.style.animationDelay = (Math.random() * 8) + 's';
+                document.body.appendChild(flake);
+            }
+        }
+
+        // Səhifəni aşağı sürüşdürdükdə elementlərin yumşaq görünməsi
+        function initScrollReveal() {
+            const elements = document.querySelectorAll('.fade-up');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            elements.forEach(el => observer.observe(el));
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            createSnowflakes();
+            initScrollReveal();
+        });
+    </script>
+</body>
+</html>
