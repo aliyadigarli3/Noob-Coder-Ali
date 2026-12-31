@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeni İliniz Mübarək! - 2027</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        midnight: '#090D16',
+                        cardbg: '#111827',
+                        gold: {
+                            300: '#FDE047',
+                            400: '#FACC15',
+                            500: '#EAB308',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #090D16;
+            color: #F8FAFC;
+        }
+
+        .gold-text {
+            background: linear-gradient(135deg, #FEF08A 0%, #FACC15 60%, #D97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-gold-400 selection:text-midnight">
+
+    <!-- Yuxarı Banner / Qəhrəman (Hero) Bölməsi -->
+    <header class="relative w-full h-[65vh] sm:h-[75vh] flex items-center justify-center overflow-hidden">
+        <!-- Arxa plan Yeni il yolkası və işıqlar şəkli -->
+        <img 
+            src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1920&q=80" 
+            alt="Yeni İl Yolkası və İşıqlar" 
+            class="absolute inset-0 w-full h-full object-cover object-center opacity-55"
+            onerror="this.src='https://placehold.co/1920x1080/090D16/FACC15?text=Yeni+Il+2027'"
+        >
+        <!-- Yumşaq qaranlıq keçid (Gradient) -->
+        <div class="absolute inset-0 bg-gradient-to-b from-midnight/50 via-midnight/60 to-midnight"></div>
+
+        <!-- Başlıq Mətni -->
+        <div class="relative z-10 text-center px-5 max-w-2xl mx-auto">
+            <p class="text-gold-300/90 text-xs sm:text-sm uppercase tracking-[0.25em] mb-4 font-medium">
+                31 Dekabr • Yeni İl Bayramı
+            </p>
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-tight mb-4">
+                Yeni İliniz Mübarək <br>
+                <span class="gold-text text-5xl sm:text-7xl md:text-8xl">2027</span>
+            </h1>
+            <div class="w-16 h-[1px] bg-gold-400/50 mx-auto my-5"></div>
+            <p class="text-slate-200 text-base sm:text-lg font-light leading-relaxed">
+                Dünya Azərbaycanlılarının Həmrəyliyi Günü və Yeni il münasibətilə ən səmimi arzularla!
+            </p>
+        </div>
+    </header>
+
+    <!-- Əsas Təbrik Mətni və Şəkillər Bölməsi -->
+    <main class="max-w-4xl mx-auto px-5 sm:px-8 py-12 sm:py-16 flex flex-col gap-16">
+
+        <!-- Səmimi Təbrik Mətni -->
+        <section class="text-center max-w-2xl mx-auto">
+            <h2 class="font-serif text-2xl sm:text-3xl text-gold-300 mb-6 font-medium">
+                Qoy Yeni İl Hər Birimizə Uğur Gətirsin
+            </h2>
+            <p class="text-slate-300 text-base sm:text-lg leading-loose font-light mb-5">
+                Köhnə ilin bütün qayğılarını geridə qoyaraq yeni ümidlər və gözəl arzularla 2027-ci ili qarşılayırıq. Yeni ilin evinizə bol ruzi-bərəkət, süfrənizə bolluq, canınıza möhkəm sağlamlıq gətirməsini arzulayırıq.
+            </p>
+            <p class="text-slate-300 text-base sm:text-lg leading-loose font-light">
+                Hər yeni gününüz sevinc, hüzur və sevdiklərinizin əhatəsində xoş xatirələrlə dolu olsun. Bayramınız mübarək!
+            </p>
+        </section>
+
+        <!-- Minimal Şəkil Qalereyası (3 sütunlu, mobildə alt-alta) -->
+        <section class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+            <!-- Kart 1: Qış Mənzərəsi -->
+            <div class="group overflow-hidden rounded-2xl bg-cardbg border border-white/10">
+                <div class="aspect-[4/3] overflow-hidden">
+                    <img 
+                        src="https://images.unsplash.com/photo-1482517967863-00e15c9b44be?auto=format&fit=crop&w=800&q=80" 
+                        alt="Qış və Bayram İşıqları" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        onerror="this.src='https://placehold.co/800x600/111827/FACC15?text=Bayram+Isiqlari'"
+                    >
+                </div>
+                <div class="p-5 text-center">
+                    <h3 class="font-serif text-lg text-gold-300 mb-1">Hüzur və Sevinc</h3>
+                    <p class="text-sm text-slate-400 font-light">
+                        Hər anınız bayram işıqları kimi parlaq və isti olsun.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Kart 2: Yeni İl Bəzəkləri -->
+            <div class="group overflow-hidden rounded-2xl bg-cardbg border border-white/10">
+                <div class="aspect-[4/3] overflow-hidden">
+                    <img 
+                        src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=80" 
+                        alt="Yeni İl Yolka Bəzəkləri" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        onerror="this.src='https://placehold.co/800x600/111827/FACC15?text=Yeni+Il+Bezeyi'"
+                    >
+                </div>
+                <div class="p-5 text-center">
+                    <h3 class="font-serif text-lg text-gold-300 mb-1">Sağlamlıq və Bərəkət</h3>
+                    <p class="text-sm text-slate-400 font-light">
+                        Ailənizlə birlikdə sağlam, firavan və xoşbəxt bir il diləyirik.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Kart 3: Atəşfəşanlıq -->
+            <div class="group overflow-hidden rounded-2xl bg-cardbg border border-white/10">
+                <div class="aspect-[4/3] overflow-hidden">
+                    <img 
+                        src="https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=800&q=80" 
+                        alt="Yeni İl Atəşfəşanlığı" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        onerror="this.src='https://placehold.co/800x600/111827/FACC15?text=2027+Atesfesanliq'"
+                    >
+                </div>
+                <div class="p-5 text-center">
+                    <h3 class="font-serif text-lg text-gold-300 mb-1">Yeni Uğurlar</h3>
+                    <p class="text-sm text-slate-400 font-light">
+                        2027-ci il bütün arzularınızın gerçəkləşdiyi il olsun.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Sadə Alt Bilgi (Footer) -->
+    <footer class="border-t border-white/10 py-8 text-center px-4">
+        <p class="font-serif text-gold-400 text-base mb-1">Yeni İliniz Mübarək — 2027</p>
+        <p class="text-slate-500 text-xs">Xoş arzularla!</p>
+    </footer>
+
+</body>
+</html>
