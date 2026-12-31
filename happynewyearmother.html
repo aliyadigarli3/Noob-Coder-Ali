@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Əziz Anam, Yeni İlin Mübarək! — 2027</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    },
+                    colors: {
+                        velvet: '#140B0E',
+                        burgundy: '#231117',
+                        cream: '#FDF8F2',
+                        champagne: {
+                            200: '#F7E7CE',
+                            300: '#EED2A6',
+                            400: '#DFB678',
+                            500: '#C8964E',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #140B0E;
+            color: #FDF8F2;
+            overflow-x: hidden;
+        }
+
+        /* Qızılı-şampan mətn parıltısı */
+        .champagne-text {
+            background: linear-gradient(135deg, #FFF5E4 0%, #EED2A6 45%, #C8964E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* İsti şam işığı effekti */
+        .warm-glow {
+            box-shadow: 0 20px 60px -15px rgba(200, 150, 78, 0.16);
+        }
+
+        /* Zərif qar dənəcikləri */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: rgba(253, 248, 242, 0.45);
+            user-select: none;
+            pointer-events: none;
+            z-index: 40;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10vh) translateX(0px);
+            }
+            50% {
+                transform: translateY(50vh) translateX(15px);
+            }
+            100% {
+                transform: translateY(110vh) translateX(-10px);
+            }
+        }
+
+        /* Yumşaq açılış animasiyası */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-champagne-400 selection:text-velvet">
+
+    <!-- Yuxarı Qəhrəman (Hero) Bölməsi -->
+    <header class="relative w-full min-h-[82vh] sm:min-h-[88vh] flex items-center justify-center overflow-hidden">
+        <!-- İsti Yeni il şamları və yolka işıqları fon şəkli -->
+        <img 
+            src="https://images.unsplash.com/photo-1513297887119-d46091b24bfa?auto=format&fit=crop&w=1920&q=85" 
+            alt="Yeni İl İşıqları və İsti Bayram Atmosferi" 
+            class="absolute inset-0 w-full h-full object-cover object-center scale-105 opacity-50"
+            onerror="this.src='https://placehold.co/1920x1080/140B0E/EED2A6?text=Eziz+Anam+Yeni+Ilin+Mubarek'"
+        >
+        <!-- İsti tünd məxməri keçid (Gradient) -->
+        <div class="absolute inset-0 bg-gradient-to-b from-velvet/60 via-velvet/55 to-velvet"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(200,150,78,0.12)_0%,transparent_70%)]"></div>
+
+        <!-- Mərkəzi Başlıq -->
+        <div class="relative z-10 text-center px-6 max-w-3xl mx-auto py-12">
+            <span class="inline-block text-champagne-300 text-xs sm:text-sm uppercase tracking-[0.3em] mb-5 font-normal">
+                Yeni İl • 2027
+            </span>
+            <h1 class="font-serif text-5xl sm:text-7xl md:text-8xl font-semibold tracking-tight leading-[1.08] mb-6">
+                Əziz Anam,<br>
+                <span class="champagne-text italic font-bold">Yeni İlin Mübarək!</span>
+            </h1>
+            
+            <!-- Zərif dekorativ xətt -->
+            <div class="flex items-center justify-center gap-3 my-7">
+                <span class="w-12 h-[1px] bg-champagne-400/40"></span>
+                <span class="text-champagne-400 text-sm">✦</span>
+                <span class="w-12 h-[1px] bg-champagne-400/40"></span>
+            </div>
+
+            <p class="text-cream/90 text-base sm:text-xl font-light leading-relaxed max-w-xl mx-auto">
+                Həyatımın ən gözəl işığı, evimizin istisi və ən böyük dayağım — yeni il sənə dünyalar qədər sevinc və sağlamlıq gətirsin.
+            </p>
+        </div>
+    </header>
+
+    <!-- Əsas Məzmun -->
+    <main class="max-w-4xl mx-auto px-5 sm:px-8 pb-20 flex flex-col gap-20">
+
+        <!-- Ana Üçün Səmimi Məktub Kartı -->
+        <section class="fade-up relative bg-burgundy/80 backdrop-blur-sm border border-champagne-400/20 rounded-3xl p-7 sm:p-12 md:p-14 warm-glow">
+            <!-- Künc bəzəkləri -->
+            <div class="text-center mb-8">
+                <p class="font-serif italic text-champagne-300 text-2xl sm:text-3xl">
+                    Canım Anam...
+                </p>
+            </div>
+
+            <div class="space-y-6 text-cream/90 text-base sm:text-lg leading-[1.9] font-light text-center max-w-2xl mx-auto">
+                <p>
+                    Yeni bir ilin astanasında ən böyük arzum sənin həmişə sağlam, gümrah və üzünün daim gülər olmasıdır. Sənin məhəbbətin, fədakarlığın və hər zaman yanımda olmağın mənim həyatdakı ən qiymətli xəzinəmdir.
+                </p>
+                <p>
+                    Qoy <span class="text-champagne-300 font-normal">2027-ci il</span> sənə yorğunluq yox, yalnız rahatlıq, hüzur və könlündən keçən bütün gözəllikləri bəxş etsin. Hər sabahın xoş xəbərlərlə, hər günün sevgi ilə açılsın.
+                </p>
+                <p>
+                    Nə yaxşı ki, varsan, nə yaxşı ki, mənim anamsan. Yeni ilin mübarək olsun, əziz Anam!
+                </p>
+            </div>
+
+            <!-- Sevgi İmzası -->
+            <div class="mt-10 pt-8 border-t border-champagne-400/15 text-center">
+                <p class="font-serif italic text-2xl sm:text-3xl champagne-text font-semibold">
+                    Səni çox sevirəm ♥
+                </p>
+            </div>
+        </section>
+
+        <!-- Zərif Bayram Şəkilləri və Arzular (3 Kart) -->
+        <section class="fade-up grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-7">
+            <!-- Kart 1: İsti Ailə Ocağı -->
+            <article class="group overflow-hidden rounded-3xl bg-burgundy/60 border border-champagne-400/15 transition duration-500 hover:border-champagne-400/40">
+                <div class="aspect-[4/5] sm:aspect-[3/4] overflow-hidden relative">
+                    <img 
+                        src="https://images.unsplash.com/photo-1544273677-c433136021d4?auto=format&fit=crop&w=800&q=85" 
+                        alt="İsti Şam İşığı və Yeni İl Rahatlığı" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        onerror="this.src='https://placehold.co/800x1000/231117/EED2A6?text=Huzur+ve+Istilik'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-velvet via-velvet/20 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6 text-center">
+                        <h2 class="font-serif text-2xl text-champagne-200 mb-1.5">Hüzur və İstilik</h2>
+                        <p class="text-sm text-cream/80 font-light leading-relaxed">
+                            Qəlbin hər zaman bu bayram işıqları kimi isti və işıqlı olsun.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Kart 2: Möhkəm Sağlamlıq -->
+            <article class="group overflow-hidden rounded-3xl bg-burgundy/60 border border-champagne-400/15 transition duration-500 hover:border-champagne-400/40">
+                <div class="aspect-[4/5] sm:aspect-[3/4] overflow-hidden relative">
+                    <img 
+                        src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=800&q=85" 
+                        alt="Yeni İl Hədiyyələri və Bəzəkləri" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        onerror="this.src='https://placehold.co/800x1000/231117/EED2A6?text=Can+Sagligi'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-velvet via-velvet/20 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6 text-center">
+                        <h2 class="font-serif text-2xl text-champagne-200 mb-1.5">Can Sağlığı</h2>
+                        <p class="text-sm text-cream/80 font-light leading-relaxed">
+                            Yeni ildə ən böyük arzumuz sənin sağlam və xoşbəxt olmağındır.
+                        </p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Kart 3: Parlaq Günlər -->
+            <article class="group overflow-hidden rounded-3xl bg-burgundy/60 border border-champagne-400/15 transition duration-500 hover:border-champagne-400/40">
+                <div class="aspect-[4/5] sm:aspect-[3/4] overflow-hidden relative">
+                    <img 
+                        src="https://images.unsplash.com/photo-1514539079130-25950c84af65?auto=format&fit=crop&w=800&q=85" 
+                        alt="Yeni İl İşıqları" 
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-700"
+                        onerror="this.src='https://placehold.co/800x1000/231117/EED2A6?text=Parlaq+Gunler+2027'"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-velvet via-velvet/20 to-transparent"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6 text-center">
+                        <h2 class="font-serif text-2xl text-champagne-200 mb-1.5">Xoş Xatirələr</h2>
+                        <p class="text-sm text-cream/80 font-light leading-relaxed">
+                            2027-ci il sənə yalnız gülüş və unudulmaz gözəl anlar gətirsin.
+                        </p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Zərif Alt Bilgi (Footer) -->
+    <footer class="border-t border-champagne-400/15 py-10 text-center px-5">
+        <p class="font-serif text-champagne-300 text-xl mb-1.5">Yeni İlin Mübarək, Əziz Anam — 2027</p>
+        <p class="text-cream/50 text-xs tracking-widest uppercase">Sonsuz sevgi və hörmətlə</p>
+    </footer>
+
+    <!-- Yüngül qar dənəcikləri və yumşaq açılış skripti -->
+    <script>
+        // Zərif, göz yormayan qar dənəcikləri yaratmaq
+        function createSnowflakes() {
+            const count = window.innerWidth < 640 ? 18 : 30;
+            for (let i = 0; i < count; i++) {
+                const flake = document.createElement('div');
+                flake.className = 'snowflake';
+                flake.textContent = '❄';
+                flake.style.left = Math.random() * 100 + 'vw';
+                flake.style.fontSize = (Math.random() * 10 + 8) + 'px';
+                flake.style.opacity = (Math.random() * 0.4 + 0.15).toString();
+                flake.style.animationDuration = (Math.random() * 8 + 8) + 's';
+                flake.style.animationDelay = (Math.random() * 8) + 's';
+                document.body.appendChild(flake);
+            }
+        }
+
+        // Səhifəni aşağı sürüşdürdükdə elementlərin yumşaq görünməsi
+        function initScrollReveal() {
+            const elements = document.querySelectorAll('.fade-up');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            elements.forEach(el => observer.observe(el));
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            createSnowflakes();
+            initScrollReveal();
+        });
+    </script>
+</body>
+</html>
